@@ -29,3 +29,9 @@ The separate `driver_3_python.py` script contains the original OpenCV/dlib workf
 ## Limitations
 
 This is a student project and a visual alert prototype. It has not been validated for use while driving and must not replace safe driving practices or commercial driver-monitoring systems.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

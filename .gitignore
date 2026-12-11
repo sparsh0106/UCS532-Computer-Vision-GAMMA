@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environments & secrets
+.env
+.venv/
+env/
+venv/
+
+# Weights & Biases / ML caches
+wandb/
+*.cache
+
+# Build / packaging
+build/
+dist/
+*.exe
+*.spec
+
+# Gradio / Streamlit
+.gradio/
+.streamlit/secrets.toml
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
